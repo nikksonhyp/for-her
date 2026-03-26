@@ -46,6 +46,12 @@ button {
     position: fixed;
     background: #d1d5db;
     color: black;
+width: auto;
+    padding: 6px 10px;
+    font-size: 12px;
+
+    transition: 0.1s;
+
 }
 </style>
 </head>
